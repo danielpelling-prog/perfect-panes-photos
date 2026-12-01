@@ -6,7 +6,7 @@
 | 02 | Burgess Hill | Soffit and fascia clean | `2026-11-burgess-hill-soffit-fascia-02-*` | Instagram (tall) and Google (wide, Book button) 21 Nov 2026 |
 | 03 | Burgess Hill | Window clean: frames and sills | `2026-11-burgess-hill-windows-sills-03-*` | Instagram (tall) and Google (wide, Book button) 24 Nov 2026 |
 | 04 | Burgess Hill | Conservatory roof clean (before photo from inside, after video from above) | `photos/2025-07-burgess-hill-conservatory-roof-04-*` (tall = before/after), `videos/2025-07-burgess-hill-conservatory-roof-04-after.mp4` | Reel reposted 19 Nov 2026 with branded cover (`photos/2025-07-burgess-hill-conservatory-roof-04-reel-cover.jpg`). Before/after image: Instagram (tall) and Google (wide, Book button) 26 Nov 2026 |
-| 05 | Burgess Hill | Conservatory roof clean (brown frame) | `photos/burgess-hill-conservatory-roof-05-*` (cropped: a framed family photo was visible inside) | Not yet |
+| 05 | Burgess Hill | Conservatory roof clean (brown frame) | `photos/burgess-hill-conservatory-roof-05-*` (cropped: a framed family photo was visible inside) | Instagram (tall) and Google (wide, Book button), 1 Dec 2026 |
 | 06 | Burgess Hill | Conservatory roof clean (white lean-to) | `photos/burgess-hill-conservatory-roof-06-*` (cropped: storage boxes visible inside) | Reserve: difference is hard to see once cropped |
 
 
